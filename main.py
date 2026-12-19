@@ -5,7 +5,7 @@ from handlers import sleep
 
 class Sleep(Module):
     name: str = "Sleep"
-    version: str = "1.0.0"
+    version: str = "1.0.2"
     author: str = "Keva1z"
 
     def __init__(self, client: FearClient) -> None:

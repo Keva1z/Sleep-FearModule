@@ -63,6 +63,7 @@ Every module must define a class inheriting from `Module`.
 ```python
 from fearModule import FearClient, Module
 
+
 class MyModule(Module):
     name = "My Module"
     version = "1.0.0"
