@@ -12,20 +12,6 @@ wheels = [
 ]
 
 [[package]]
-<<<<<<< HEAD
-=======
-name = "fear-module-template"
-version = "1.0.1"
-source = { editable = "." }
-dependencies = [
-    { name = "fearmodule" },
-]
-
-[package.metadata]
-requires-dist = [{ name = "fearmodule", git = "https://github.com/Fear-Selfbot/fearModule.git?rev=v0.7.1" }]
-
-[[package]]
->>>>>>> be200a48b9d9b6848e2acf3ff5188033b1db84b5
 name = "fearmodule"
 version = "0.7.1"
 source = { git = "https://github.com/Fear-Selfbot/fearModule.git?rev=v0.7.1#1894701c27fc0da269f5d1297c5fe492cde90a21" }
@@ -182,14 +168,14 @@ wheels = [
 
 [[package]]
 name = "sleep"
-version = "1.0.0"
+version = "1.0.2"
 source = { editable = "." }
 dependencies = [
     { name = "fearmodule" },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "fearmodule", git = "https://github.com/Fear-Selfbot/fearModule.git?rev=v0.6.3" }]
+requires-dist = [{ name = "fearmodule", git = "https://github.com/Fear-Selfbot/fearModule.git?rev=v0.7.1" }]
 
 [[package]]
 name = "sqlalchemy"
