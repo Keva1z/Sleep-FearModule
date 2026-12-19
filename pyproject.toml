@@ -1,6 +1,6 @@
 [project]
 name = "sleep"
-version = "1.0.2"
+version = "1.0.3"
 description = "Sleep module"
 readme = "README.md"
 authors = [{ name = "Keva1z", email = "Keva1z@yandex.ru" }]
