@@ -1,11 +1,11 @@
 from fearModule import FearClient, Module
 
-from handlers import example
+from .handlers import example
 
 
 class Example(Module):
     name: str = "Example"
-    version: str = "1.0.0"
+    version: str = "1.0.1"
     author: str = "Author"
 
     def __init__(self, client: FearClient) -> None:

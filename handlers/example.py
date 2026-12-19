@@ -1,10 +1,12 @@
-from fearModule import ClientType, Command, Module
-from pyrogram import Client, filters
+from fearModule import Command, Module
+from pyrogram import Client
 from pyrogram.enums import ParseMode
-from pyrogram.handlers import MessageHandler
 from pyrogram.types import Message
 
+command = Command.user("example", "Example command")
 
+
+@command.on_message(me_only=True)
 async def example_handler(client: Client, message: Message) -> None:
     client = Module.castUser(client)
 
@@ -12,13 +14,3 @@ async def example_handler(client: Client, message: Message) -> None:
         await message.edit(
             "**Example module message edit**", parse_mode=ParseMode.MARKDOWN
         )
-
-
-command = Command("example", ".", "Example command", ClientType.USER)
-
-handler = MessageHandler(
-    example_handler,
-    command.filter & filters.me,
-)
-
-command.add_handler(handler)
